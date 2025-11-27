@@ -1,4 +1,4 @@
-# Ocean-Finance-
+# Ocean-Finance
 Where is the Money?
 
 1. Problem Definition
