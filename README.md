@@ -190,3 +190,21 @@ What evidence would prove the idea is not useful or not needed?
 What conditions signal that further investment is a waste of time?
 
 Be precise.
+
+/
+README.md
+docs/
+    problem.md
+    principles.md
+    decomposition.md
+    mvp.md
+    validation.md
+analysis/
+    references.md
+    notes.md
+    diagrams/
+mvp/
+    blueprint.pdf
+    value_chain_map.png
+    dataset.csv
+LICENSE
